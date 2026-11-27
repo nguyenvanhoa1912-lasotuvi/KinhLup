@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- tay cam -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M60,62 L66,56 L82,72 Q84,74 82,76 L78,80 Q76,82 74,80 Z" />
+    <!-- vanh kinh -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M46,24 A22,22 0 1,1 45.99,24 Z M46,31 A15,15 0 1,0 46.01,31 Z" />
+    <!-- mat kinh -->
+    <path
+        android:fillColor="#4FC3F7"
+        android:fillAlpha="0.85"
+        android:pathData="M46,31 A15,15 0 1,1 45.99,31 Z" />
+    <!-- anh sang phan chieu -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.8"
+        android:pathData="M38,40 Q40,34 46,33 L46,36 Q42,37 41,41 Z" />
+</vector>
